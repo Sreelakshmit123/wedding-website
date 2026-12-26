@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FBF7F0" />
+  <meta name="color-scheme" content="light" />
+
+  <!-- SEO Metadata -->
+  <title>Sreelakshmi &amp; Ramjith — Wedding Invitation | April 11, 2027</title>
+  <meta name="description"
+    content="Together with our families, we invite you to celebrate the wedding of Sreelakshmi &amp; Ramjith on Sunday, April 11, 2027, at MP Auditorium, Kodathipadi, Mannarkkad, Kerala. Muhurtham: 10:15 AM – 11:15 AM." />
+  <meta name="keywords"
+    content="Sreelakshmi, Ramjith, Wedding Invitation, Kerala Wedding, Mannarkkad, MP Auditorium, Kodathipadi, April 11 2027" />
+  <meta name="author" content="Sreelakshmi &amp; Ramjith" />
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sreelakshmi &amp; Ramjith — Wedding Invitation" />
+  <meta property="og:description"
+    content="April 11, 2027 • Muhurtham: 10:15 AM – 11:15 AM • MP Auditorium, Kodathipadi, Mannarkkad, Kerala." />
+  <meta property="og:site_name" content="Sreelakshmi &amp; Ramjith Wedding" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sreelakshmi &amp; Ramjith — Wedding Invitation" />
+  <meta name="twitter:description"
+    content="Join us in celebrating the beginning of our forever on April 11, 2027 in Mannarkkad, Kerala." />
+
+  <!-- Custom Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="apple-touch-icon" href="./favicon.svg" />
+
+  <!-- Google Fonts: Romantic Editorial Pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <script type="module" crossorigin src="./assets/index-Cx6paE8O.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C8s5DTNY.css">
+</head>
+
+<body class="locked">
+  <!-- Subtle handmade cotton paper grain overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Floating jasmine & blush rose petals canvas -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- Persistent Floating Music Control (visible once envelope is opened or user interacts) -->
+  <button id="music-toggle" class="music-toggle" type="button" aria-label="Toggle background music" aria-pressed="false"
+    title="Play or mute background music">
+    <span class="music-bars" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+    <svg class="music-icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+      <line x1="23" y1="9" x2="17" y2="15"></line>
+      <line x1="17" y1="9" x2="23" y2="15"></line>
+    </svg>
+  </button>
+
+  <!-- ============================================================
+         1. OPENING SCREEN — Animated Luxury Wedding Envelope
+         ============================================================ -->
+  <section id="opening-screen" class="opening-screen" role="dialog" aria-modal="true"
+    aria-label="Wedding Invitation Envelope">
+    <div class="opening-backdrop-ornament top" aria-hidden="true"></div>
+    <div class="opening-backdrop-ornament bottom" aria-hidden="true"></div>
+
+    <div class="opening-inner">
+      <p class="opening-kicker">
+        <span class="ornament-line"></span>
+        <span>Wedding Invitation</span>
+        <span class="ornament-line"></span>
+      </p>
+
+      <h1 class="opening-names">
+        <span class="script-name">Sreelakshmi</span>
+        <span class="opening-amp">&amp;</span>
+        <span class="script-name">Ramjith</span>
+      </h1>
+
+      <p class="opening-date-line">April 11, 2027 &bull; Mannarkkad, Kerala</p>
+
+      <!-- Interactive 3D Envelope -->
+      <div id="envelope-stage" class="envelope-stage" role="button" tabindex="0"
+        aria-label="Tap to open Sreelakshmi and Ramjith's wedding invitation">
+        <div class="envelope" id="envelope">
+          <!-- Back panel of envelope -->
+          <div class="env-back"></div>
+
+          <!-- Rising inner cream invitation letter -->
+          <div class="env-letter" aria-hidden="true">
+            <div class="env-letter-border">
+              <span class="env-letter-sub">Save the Date</span>
+              <span class="env-letter-names">Sreelakshmi &amp; Ramjith</span>
+              <span class="env-letter-date">11 &bull; 04 &bull; 2027</span>
+              <span class="env-letter-flourish"></span>
+            </div>
+          </div>
+
+          <!-- Side & bottom folded flaps -->
+          <div class="env-flap-left"></div>
+          <div class="env-flap-right"></div>
+          <div class="env-flap-bottom"></div>
+
+          <!-- Animated triangular top flap -->
+          <div class="env-flap-top"></div>
+
+          <!-- Champagne gold embossed wax seal -->
+          <div class="wax-seal" id="wax-seal" aria-hidden="true">
+            <div class="wax-seal-ring">
+              <span class="wax-seal-text">S&amp;R</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button id="open-invitation-btn" class="btn-primary open-btn" type="button">
+        <span class="btn-shimmer" aria-hidden="true"></span>
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+        </svg>
+        <span>Open Invitation</span>
+      </button>
+
+      <p class="opening-hint">Tap to open with soft music</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+         MAIN SCROLLABLE INVITATION (Mobile-first Card Experience)
+         ============================================================ -->
+  <main id="invitation-main" class="invitation-main" aria-hidden="true">
+    <div class="invitation-shell">
+      <!-- Double Kasavu-inspired gold inner frame running softly along desktop card -->
+      <div class="shell-border-outer" aria-hidden="true"></div>
+
+      <!-- --------------------------------------------------------
+             2. HERO / MAIN INVITATION SECTION
+             -------------------------------------------------------- -->
+      <header id="hero" class="section hero-section">
+        <!-- Interactive one-side flowering tree branch (silently tappable for extra red rose petals) -->
+        <div
+          id="hero-branch"
+          class="hero-floral-wrap hero-branch-wrap"
+          role="button"
+          tabindex="0"
+          aria-label="Tree branch"
+        >
+          <img
+            src="./assets/blossom-branch-CulmuZMa.jpg"
+            alt="Flowering tree branch"
+            class="hero-floral-img hero-branch-img blend-ivory"
+            loading="eager"
+            decoding="async"
+            draggable="false"
+          />
+        </div>
+
+        <div class="hero-content reveal">
+          <!-- Small sacred Kerala brass lamp emblem (SVG fallback + subtle gold) -->
+          <div class="kerala-emblem" aria-hidden="true">
+            <svg viewBox="0 0 120 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 16H44" stroke="url(#goldLineL)" stroke-width="0.9" stroke-linecap="round" />
+              <path d="M76 16H112" stroke="url(#goldLineR)" stroke-width="0.9" stroke-linecap="round" />
+              <path d="M60 5C62.5 9.5 66 12.2 66 16C66 19.3 63.3 22 60 22C56.7 22 54 19.3 54 16C54 12.2 57.5 9.5 60 5Z"
+                stroke="#B4914D" stroke-width="1" fill="#F2E4DC" fill-opacity="0.65" />
+              <path
+                d="M60 9.5C61.2 12 62.5 13.8 62.5 15.8C62.5 17.3 61.4 18.5 60 18.5C58.6 18.5 57.5 17.3 57.5 15.8C57.5 13.8 58.8 12 60 9.5Z"
+                fill="#C8A96B" fill-opacity="0.6" />
+              <circle cx="48" cy="16" r="1.4" fill="#C8A96B" />
+              <circle cx="72" cy="16" r="1.4" fill="#C8A96B" />
+              <path d="M60 22V27" stroke="#B4914D" stroke-width="0.9" />
+              <path d="M53 27H67" stroke="#B4914D" stroke-width="0.9" stroke-linecap="round" />
+              <defs>
+                <linearGradient id="goldLineL" x1="8" y1="16" x2="44" y2="16" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#C8A96B" stop-opacity="0" />
+                  <stop offset="1" stop-color="#B4914D" />
+                </linearGradient>
+                <linearGradient id="goldLineR" x1="76" y1="16" x2="112" y2="16" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#B4914D" />
+                  <stop offset="1" stop-color="#C8A96B" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+
+          <p class="eyebrow">The Wedding Of</p>
+
+          <div class="hero-names">
+            <h2 class="couple-name reveal reveal-delay-1">Sreelakshmi</h2>
+            <div class="couple-amp-wrap reveal reveal-delay-2" aria-hidden="true">
+              <span class="amp-line"></span>
+              <span class="couple-amp">&amp;</span>
+              <span class="amp-line"></span>
+            </div>
+            <h2 class="couple-name reveal reveal-delay-2">Ramjith</h2>
+          </div>
+
+          <p class="welcome-message reveal reveal-delay-3">
+            Together with our families, we invite you to celebrate the beginning of our forever.
+          </p>
+
+          <!-- Premium Invitation-Card Date Strip -->
+          <div class="save-date-card reveal reveal-delay-4">
+            <div class="save-date-inner">
+              <span class="save-date-side">Sunday</span>
+              <div class="save-date-center">
+                <span class="save-date-month">April</span>
+                <span class="save-date-day">11</span>
+                <span class="save-date-year">2027</span>
+              </div>
+              <span class="save-date-side">10:15 AM</span>
+            </div>
+            <p class="save-date-venue">MP Auditorium &bull; Mannarkkad, Kerala</p>
+          </div>
+
+          <a href="#countdown" class="scroll-cue reveal reveal-delay-4" aria-label="Scroll to countdown">
+            <span>Scroll to explore</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14"></path>
+              <path d="m19 12-7 7-7-7"></path>
+            </svg>
+          </a>
+        </div>
+      </header>
+
+      <!-- Ornamental Section Divider -->
+      <div class="section-divider reveal" aria-hidden="true">
+        <span class="divider-line"></span>
+        <svg class="divider-lotus" viewBox="0 0 40 24" fill="none">
+          <path d="M20 3C22 8 25 11.5 25 15.5C25 18.5 22.8 20.5 20 20.5C17.2 20.5 15 18.5 15 15.5C15 11.5 18 8 20 3Z"
+            stroke="#B4914D" stroke-width="1" fill="#F2E4DC" fill-opacity="0.7" />
+          <path d="M20 20.5C15.5 20.5 11 17.5 8 13C11.5 12.2 14.8 13.5 16.6 16" stroke="#7A8B74" stroke-width="0.95"
+            stroke-linecap="round" />
+          <path d="M20 20.5C24.5 20.5 29 17.5 32 13C28.5 12.2 25.2 13.5 23.4 16" stroke="#7A8B74" stroke-width="0.95"
+            stroke-linecap="round" />
+        </svg>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- --------------------------------------------------------
+             3. LIVE COUNTDOWN TIMER
+             -------------------------------------------------------- -->
+      <section id="countdown" class="section countdown-section">
+        <div class="reveal">
+          <p class="eyebrow">Until We Say I Do</p>
+          <h3 class="section-title">Counting down to our forever</h3>
+          <p class="section-subtitle">April 11, 2027 &bull; 10:15 AM IST</p>
+        </div>
+
+        <div class="countdown-grid reveal reveal-delay-1" id="countdown-grid" aria-live="polite">
+          <div class="countdown-tile">
+            <span class="countdown-value" id="cd-days">000</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-tile">
+            <span class="countdown-value" id="cd-hours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-tile">
+            <span class="countdown-value" id="cd-minutes">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-tile">
+            <span class="countdown-value" id="cd-seconds">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+
+        <p id="countdown-message" class="countdown-message" hidden></p>
+      </section>
+
+      <!-- Ornamental Section Divider -->
+      <div class="section-divider reveal" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-diamond"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- --------------------------------------------------------
+             4. WEDDING DETAILS
+             -------------------------------------------------------- -->
+      <section id="details" class="section details-section">
+        <div class="details-arch-card reveal">
+          <div class="arch-inner-border">
+            <div class="arch-top-motif" aria-hidden="true">
+              <svg viewBox="0 0 80 28" fill="none">
+                <path d="M40 2L43 8L49 10L43 12L40 18L37 12L31 10L37 8L40 2Z" stroke="#C8A96B" stroke-width="0.9"
+                  fill="#F2E4DC" />
+                <path d="M4 10H26" stroke="#C8A96B" stroke-width="0.8" stroke-linecap="round" opacity="0.6" />
+                <path d="M54 10H76" stroke="#C8A96B" stroke-width="0.8" stroke-linecap="round" opacity="0.6" />
+                <circle cx="40" cy="24" r="1.4" fill="#7A8B74" />
+              </svg>
+            </div>
+
+            <p class="eyebrow">Celebration Details</p>
+            <h3 class="section-title">The Wedding Ceremony</h3>
+            <p class="details-intro">
+              With blessings from the almighty and our elders, we joyfully request the honour of your presence.
+            </p>
+
+            <ul class="details-list">
+              <li class="detail-item reveal reveal-delay-1">
+                <div class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                </div>
+                <div class="detail-copy">
+                  <span class="detail-label">Date</span>
+                  <span class="detail-value">April 11, 2027</span>
+                  <span class="detail-sub">Sunday</span>
+                </div>
+              </li>
+
+              <li class="detail-item reveal reveal-delay-2">
+                <div class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <polyline points="12 7 12 12 15.5 14"></polyline>
+                  </svg>
+                </div>
+                <div class="detail-copy">
+                  <span class="detail-label">Muhurtham &amp; Time</span>
+                  <span class="detail-value">10:15 AM – 11:15 AM</span>
+                  <span class="detail-sub">Auspicious Morning Ceremony</span>
+                </div>
+              </li>
+
+              <li class="detail-item reveal reveal-delay-3">
+                <div class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M3 21h18"></path>
+                    <path d="M5 21V7l7-4 7 4v14"></path>
+                    <path d="M9 21v-6h6v6"></path>
+                  </svg>
+                </div>
+                <div class="detail-copy">
+                  <span class="detail-label">Venue</span>
+                  <span class="detail-value">MP Auditorium</span>
+                  <span class="detail-sub">Wedding Hall &amp; Reception</span>
+                </div>
+              </li>
+
+              <li class="detail-item reveal reveal-delay-4">
+                <div class="detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="detail-copy">
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">Kodathipadi, Mannarkkad</span>
+                  <span class="detail-sub">Palakkad District, Kerala, India</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="details-actions reveal reveal-delay-4">
+              <button id="download-ics-btn" class="btn-outline" type="button">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                  <line x1="12" y1="14" x2="12" y2="18"></line>
+                  <line x1="10" y1="16" x2="14" y2="16"></line>
+                </svg>
+                <span>Save to Calendar</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ornamental Section Divider -->
+      <div class="section-divider reveal" aria-hidden="true">
+        <span class="divider-line"></span>
+        <svg class="divider-lotus" viewBox="0 0 40 24" fill="none">
+          <path d="M20 3C22 8 25 11.5 25 15.5C25 18.5 22.8 20.5 20 20.5C17.2 20.5 15 18.5 15 15.5C15 11.5 18 8 20 3Z"
+            stroke="#B4914D" stroke-width="1" fill="#F2E4DC" fill-opacity="0.7" />
+          <path d="M20 20.5C15.5 20.5 11 17.5 8 13C11.5 12.2 14.8 13.5 16.6 16" stroke="#7A8B74" stroke-width="0.95"
+            stroke-linecap="round" />
+          <path d="M20 20.5C24.5 20.5 29 17.5 32 13C28.5 12.2 25.2 13.5 23.4 16" stroke="#7A8B74" stroke-width="0.95"
+            stroke-linecap="round" />
+        </svg>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- --------------------------------------------------------
+             5. LOCATION & DIRECTIONS SECTION
+             -------------------------------------------------------- -->
+      <section id="location" class="section location-section">
+        <div class="reveal">
+          <p class="eyebrow">Find Your Way</p>
+          <h3 class="section-title">Wedding Venue</h3>
+        </div>
+
+        <div class="location-card reveal reveal-delay-1">
+          <!-- Watercolor venue illustration (easily replaceable in src/assets/venue-vignette.png) -->
+          <div class="venue-art-wrap parallax-layer" data-speed="0.06">
+            <img src="./assets/venue-vignette-CkcBQAga.jpg"
+              alt="Watercolor illustration of MP Auditorium wedding pavilion in Kerala"
+              class="venue-art-img blend-ivory" loading="lazy" decoding="async" />
+          </div>
+
+          <div class="location-body">
+            <h4 class="venue-name">MP Auditorium</h4>
+            <p class="venue-address">
+              Perimbadari, NH 966, Kodathipadi<br />
+              Mannarkkad, Kerala – 678762, India
+            </p>
+
+            <div class="location-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=MP+Auditorium,+Kodathipadi,+Mannarkkad,+Kerala+678762"
+                target="_blank" rel="noopener noreferrer" class="btn-primary maps-btn">
+                <span class="btn-shimmer" aria-hidden="true"></span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                </svg>
+                <span>Open in Google Maps</span>
+              </a>
+
+              <button id="copy-address-btn" class="btn-ghost" type="button">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>Copy Address</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ornamental Section Divider -->
+      <div class="section-divider reveal" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-diamond"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- --------------------------------------------------------
+             6. FINAL INVITATION MESSAGE & FOOTER
+             -------------------------------------------------------- -->
+      <footer id="closing" class="section closing-section">
+        <div class="lamp-wrap reveal">
+          <img src="./assets/nilavilakku-DK5PqoyL.jpg" alt="Traditional Kerala nilavilakku wedding lamp"
+            class="lamp-img blend-ivory" loading="lazy" decoding="async" />
+        </div>
+
+        <blockquote class="closing-quote reveal reveal-delay-1">
+          &ldquo;Your presence and blessings will make our special day even more memorable. We look forward to
+          celebrating with you!&rdquo;
+        </blockquote>
+
+        <div class="closing-signoff reveal reveal-delay-2">
+          <span class="with-love">With love,</span>
+          <p class="signoff-names">Sreelakshmi &amp; Ramjith</p>
+          <span class="signoff-date">11 &bull; 04 &bull; 2027</span>
+        </div>
+
+        <div class="footer-actions reveal reveal-delay-3">
+          <button id="share-btn" class="btn-outline" type="button">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            <span>Share Invitation</span>
+          </button>
+
+          <button id="replay-btn" class="btn-text-subtle" type="button">
+            Replay Envelope Opening
+          </button>
+        </div>
+
+        <!-- Bottom Kasavu gold border strip -->
+        <div class="kasavu-footer-strip" aria-hidden="true"></div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</body>
+
+</html>

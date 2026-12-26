@@ -1,0 +1,15 @@
+{
+  "name": "sreelakshmi-ramjith-wedding",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Mobile-first luxury digital wedding invitation for Sreelakshmi & Ramjith — April 11, 2027, MP Auditorium, Kodathipadi, Mannarkkad, Kerala.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
